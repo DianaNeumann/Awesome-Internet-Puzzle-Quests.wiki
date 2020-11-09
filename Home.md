@@ -5,7 +5,7 @@
 
 * [Квесты на Поиск Информации](https://github.com/DianaNeumann/Awesome-Internet-Puzzle-Quests/wiki/2.-%D0%9F%D0%BE%D0%B8%D1%81%D0%BA-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B8) — Вам нужно показать свою способность пользоваться интернетом. 
 
-* [CTF-like квесты](https://github.com/DianaNeumann/Awesome-Internet-Puzzle-Quests/wiki/3.-~CTF,-Jeopardy-) — Интересные задачи по криптографии, защите веб-приложений, нахождению уязвимостей, кодингу, реверсу программ и тд. 
+* [CTF-like квесты](https://github.com/DianaNeumann/Awesome-Internet-Puzzle-Quests/wiki/3.-~CTF,-Jeopardy) — Интересные задачи по криптографии, защите веб-приложений, нахождению уязвимостей, кодингу, реверсу программ и тд. 
 
 ![homeee](https://user-images.githubusercontent.com/56086653/97375181-2ac65200-18cb-11eb-80cb-313aee4e1fee.gif)
 
